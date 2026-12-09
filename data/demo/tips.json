@@ -1,0 +1,370 @@
+[
+    {
+        "id": "TIP-AC-01",
+        "appliance_keywords": [
+            "air conditioner",
+            "ac",
+            "aircon"
+        ],
+        "trigger": {
+            "min_share": 0.3
+        },
+        "text": "Set the air conditioner thermostat as high as is comfortable and run a ceiling fan with it, so the room feels cooler without the compressor working harder.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Save Energy During a Heat Wave\", https://www.jpsco.com/how-to-save-energy-during-a-heat-wave/, read 28 November 2026 and again 30 November 2026; running a ceiling fan together with the higher setting is the group's own)"
+    },
+    {
+        "id": "TIP-AC-02",
+        "appliance_keywords": [
+            "air conditioner",
+            "ac",
+            "aircon"
+        ],
+        "trigger": {
+            "min_share": 0.2
+        },
+        "text": "Clean or replace the air conditioner filter every month. A blocked filter makes the unit run longer for the same cooling.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Save Energy During a Heat Wave\", https://www.jpsco.com/how-to-save-energy-during-a-heat-wave/, read 28 November 2026; cleaning every month is the group's own)"
+    },
+    {
+        "id": "TIP-FRIDGE-01",
+        "appliance_keywords": [
+            "fridge",
+            "refrigerator"
+        ],
+        "trigger": {
+            "min_share": 0.15
+        },
+        "text": "Check the refrigerator door seal, keep the fridge out of direct sun and away from the stove, and leave space behind it so heat can escape.",
+        "category": "Refrigeration",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public sources: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/ (the door seal) and Jamaica Public Service Company Limited, \"World Cup Energy Saving Hub\", https://www.jpsco.com/world-cup-energy-saving-hub/ (space behind the fridge, away from the stove), read 29 November 2026; keeping it out of direct sun is the group's own)"
+    },
+    {
+        "id": "TIP-FRIDGE-02",
+        "appliance_keywords": [
+            "fridge",
+            "refrigerator"
+        ],
+        "trigger": {
+            "min_share": 0.25
+        },
+        "text": "Retire a second older refrigerator. A spare fridge running all day can cost more to run than the food it holds is worth.",
+        "category": "Refrigeration",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"World Cup Energy Saving Hub\", https://www.jpsco.com/world-cup-energy-saving-hub/, read 29 November 2026; the comparison with the worth of the food is the group's own)"
+    },
+    {
+        "id": "TIP-WH-01",
+        "appliance_keywords": [
+            "water heater",
+            "heater",
+            "geyser"
+        ],
+        "trigger": {
+            "min_share": 0.15
+        },
+        "text": "Put the electric water heater on a timer so it heats only before shower times, and set its thermostat near 49 degrees Celsius.",
+        "category": "Water heating",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026; the timer and the 49 degrees figure are the group's own)"
+    },
+    {
+        "id": "TIP-WH-02",
+        "appliance_keywords": [
+            "water heater",
+            "heater",
+            "geyser"
+        ],
+        "trigger": {
+            "min_share": 0.25
+        },
+        "text": "Consider a solar water heater. Heating water is one of the largest single loads in a home and sunlight costs nothing.",
+        "category": "Water heating",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 29 November 2026; that water heating is one of the largest single loads is the group's own)"
+    },
+    {
+        "id": "TIP-LIGHT-01",
+        "appliance_keywords": [
+            "bulb",
+            "light",
+            "lamp"
+        ],
+        "trigger": {
+            "min_share": 0.08
+        },
+        "text": "Replace incandescent and fluorescent bulbs with LED bulbs, which give the same light for a fraction of the watts.",
+        "category": "Lighting",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-WASH-01",
+        "appliance_keywords": [
+            "washing machine",
+            "washer"
+        ],
+        "trigger": {
+            "min_share": 0.08
+        },
+        "text": "Wash clothes in cold water and run only full loads in the washing machine.",
+        "category": "Laundry",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 29 November 2026; running only full loads is the group's own)"
+    },
+    {
+        "id": "TIP-DRY-01",
+        "appliance_keywords": [
+            "dryer"
+        ],
+        "trigger": {
+            "min_share": 0.15
+        },
+        "text": "Line dry clothes in the sun instead of using the clothes dryer, which is one of the heaviest appliances in the house.",
+        "category": "Laundry",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-TV-01",
+        "appliance_keywords": [
+            "tv",
+            "television"
+        ],
+        "trigger": {
+            "min_share": 0.08
+        },
+        "text": "Switch the television off at the wall or use a power strip, because many devices keep drawing power on standby.",
+        "category": "Entertainment",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-PUMP-01",
+        "appliance_keywords": [
+            "pump"
+        ],
+        "trigger": {
+            "min_share": 0.15
+        },
+        "text": "Reduce the hours the pool pump or water pump runs each day, and run it outside peak hours.",
+        "category": "Pumps",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 29 November 2026; running outside peak hours is the group's own)"
+    },
+    {
+        "id": "TIP-FAN-01",
+        "appliance_keywords": [
+            "fan"
+        ],
+        "trigger": {
+            "min_share": 0.1
+        },
+        "text": "A ceiling or standing fan uses a small fraction of the power of a cooling unit, so use fans alone when the evening is cool enough.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-IRON-01",
+        "appliance_keywords": [
+            "iron"
+        ],
+        "trigger": {
+            "min_share": 0.05
+        },
+        "text": "Iron a batch of clothes in one session instead of heating the iron several times a week.",
+        "category": "Laundry",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 29 November 2026)"
+    },
+    {
+        "id": "TIP-GEN-01",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Unplug chargers, set-top boxes and idle appliances, or switch them off at the wall.",
+        "category": "General",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-GEN-02",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Read the electricity meter on the same day each week and write the number down, so a rising bill is noticed early.",
+        "category": "General",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026; reading the meter by hand each week is the group's own)"
+    },
+    {
+        "id": "TIP-AC-03",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Keep the air conditioner set as high as is comfortable. Each degree higher on the thermostat uses 1 to 3 percent less electricity.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Save Energy During a Heat Wave\", https://www.jpsco.com/how-to-save-energy-during-a-heat-wave/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-AC-04",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Set a timer so the air conditioner switches off after a few hours, and let a fan keep the cool air moving.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Save Energy During a Heat Wave\", https://www.jpsco.com/how-to-save-energy-during-a-heat-wave/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-AC-05",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Turn off a window air conditioner when you leave the room for several hours.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-AC-06",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Keep lamps and television sets away from the air conditioner's thermostat. Their heat makes the unit work harder and longer than it needs to.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-AC-07",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "When buying an air conditioner, choose an energy-efficient unit of the right size for the room. One that is too large wastes energy and one that is too small works too hard.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Save Energy During a Heat Wave\", https://www.jpsco.com/how-to-save-energy-during-a-heat-wave/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-FAN-02",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Turn the ceiling fan off when you leave the room.",
+        "category": "Cooling",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-FRIDGE-03",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Keep the refrigerator door closed and decide what you want before you open it. Do not let ice build up in the freezer.",
+        "category": "Refrigeration",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-FRIDGE-04",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Do not set the refrigerator colder than it needs to be: 38 to 40 degrees Fahrenheit is recommended for the fresh food compartment.",
+        "category": "Refrigeration",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-WH-03",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Switch the electric water heater on one hour before you need hot water, and off straight after.",
+        "category": "Water heating",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-WH-04",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Fit low-flow showerheads and tap aerators so that less hot water is used.",
+        "category": "Water heating",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-COOK-01",
+        "appliance_keywords": [
+            "stove",
+            "cooker",
+            "hot plate"
+        ],
+        "trigger": {
+            "min_share": 0.1
+        },
+        "text": "On an electric stove, cook or bake several dishes at the same time, and switch the burner off a few minutes before the food is done.",
+        "category": "Cooking",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-COOK-02",
+        "appliance_keywords": [
+            "stove",
+            "cooker",
+            "hot plate"
+        ],
+        "trigger": {
+            "min_share": 0.05
+        },
+        "text": "Use a microwave or pressure cooker to shorten cooking time, match the pot to the size of the burner, and keep the lid on when boiling water.",
+        "category": "Cooking",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-LIGHT-02",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Turn off lights that are not being used, and use daylight during the day: open the curtains instead of switching on a lamp.",
+        "category": "Lighting",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-LIGHT-03",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Put outside and security lights on a light sensor, so they come on at night and go off at daybreak.",
+        "category": "Lighting",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Saving Toolkit\", https://www.jpsco.com/energy-saving-toolkit/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-GEN-03",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "When buying a new appliance or electronic device, check that it is energy efficient.",
+        "category": "General",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-GEN-04",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "Arrange annual maintenance by a qualified technician for your appliances, especially air conditioners.",
+        "category": "General",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    },
+    {
+        "id": "TIP-GEN-05",
+        "appliance_keywords": [],
+        "trigger": {
+            "min_share": 0.0
+        },
+        "text": "If you have a smart meter, use the JPS mobile app to track your electricity use by the hour, so you can cut back before the end of the month.",
+        "category": "General",
+        "source": "Group 12 tips document (written by the group's Data and model developer, 28 November 2026; public source: Jamaica Public Service Company Limited, \"Energy Management Tips\", https://www.jpsco.com/energy-saving-tips/, read 28 November 2026)"
+    }
+]

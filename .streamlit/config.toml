@@ -1,0 +1,27 @@
+# Island Daylight: the app's colours and fonts.
+# Sand background, white cards, sea-teal for actions, mango for highlights.
+# The fonts load from Google Fonts; with no internet the app falls back to
+# the computer's own sans-serif font and nothing else changes.
+
+[theme]
+base = "light"
+primaryColor = "#0F5C63"
+backgroundColor = "#FBF7EF"
+secondaryBackgroundColor = "#F3EEE3"
+textColor = "#1D2B2C"
+linkColor = "#0F5C63"
+borderColor = "#EDE5D6"
+showWidgetBorder = true
+baseRadius = "14px"
+buttonRadius = "full"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap, sans-serif"
+greenColor = "#2F8F46"
+orangeColor = "#F59E2B"
+redColor = "#D9466F"
+blueColor = "#0F5C63"
+chartCategoricalColors = ["#0F5C63", "#F59E2B", "#D9466F", "#5BA4A9", "#F7C873", "#8C3A52", "#9DB8B5", "#C97A1E", "#2F8F46", "#6B7778"]
+
+[client]
+# No "Deploy" button or developer menu over the app's own top bar.
+toolbarMode = "minimal"

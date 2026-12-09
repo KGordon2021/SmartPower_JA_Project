@@ -1,0 +1,52 @@
+[
+    {
+        "question": "How can I cut my air conditioner bill?",
+        "expected_tip_id": "TIP-AC-01",
+        "should_decline": false
+    },
+    {
+        "question": "My refrigerator seems to run all the time, what can I do?",
+        "expected_tip_id": "TIP-FRIDGE-01",
+        "should_decline": false
+    },
+    {
+        "question": "Is a solar water heater worth it?",
+        "expected_tip_id": "TIP-WH-02",
+        "should_decline": false
+    },
+    {
+        "question": "What kind of light bulbs should I buy?",
+        "expected_tip_id": "TIP-LIGHT-01",
+        "should_decline": false
+    },
+    {
+        "question": "How should I wash clothes to save electricity?",
+        "expected_tip_id": "TIP-WASH-01",
+        "should_decline": false
+    },
+    {
+        "question": "Does the television use power when it is on standby?",
+        "expected_tip_id": "TIP-TV-01",
+        "should_decline": false
+    },
+    {
+        "question": "How many hours should the pool pump run?",
+        "expected_tip_id": "TIP-PUMP-01",
+        "should_decline": false
+    },
+    {
+        "question": "How much income tax do I have to pay this year?",
+        "expected_tip_id": null,
+        "should_decline": true
+    },
+    {
+        "question": "What will the weather be like tomorrow?",
+        "expected_tip_id": null,
+        "should_decline": true
+    },
+    {
+        "question": "Can you tell me my bank account balance?",
+        "expected_tip_id": null,
+        "should_decline": true
+    }
+]

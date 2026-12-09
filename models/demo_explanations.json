@@ -1,0 +1,34 @@
+{
+    "model": "llama3.2:3b",
+    "saved_on": "2026-12-05",
+    "explanations": [
+        {
+            "question": "How can I cut my air conditioner bill?",
+            "answer": "To cut your air conditioner bill, try setting the air conditioner thermostat as high as is comfortable and run a ceiling fan with it, so the room feels cooler without the compressor working harder [TIP-AC-01]. Another option is to set a timer so the air conditioner switches off after a few hours, and let a fan keep the cool air moving [TIP-AC-04]. Regularly cleaning or replacing the air conditioner filter every month is also recommended [TIP-AC-02].",
+            "tip_ids": [
+                "TIP-AC-01",
+                "TIP-AC-04",
+                "TIP-AC-02"
+            ],
+            "context": "- Refrigerator: 38 kWh per month (38% of the total)\n- Air conditioner: 31 kWh per month (31% of the total)\n- Water heater: 5 kWh per month (5% of the total)"
+        },
+        {
+            "question": "What kind of light bulbs should I buy?",
+            "answer": "To reduce your energy consumption, you should replace your incandescent and fluorescent bulbs with LED bulbs, which give the same light for a fraction of the watts [TIP-LIGHT-01].",
+            "tip_ids": [
+                "TIP-LIGHT-01",
+                "TIP-LIGHT-03"
+            ],
+            "context": "- Refrigerator: 38 kWh per month (38% of the total)\n- Air conditioner: 31 kWh per month (31% of the total)\n- Water heater: 5 kWh per month (5% of the total)"
+        },
+        {
+            "question": "Does the television use power when it is on standby?",
+            "answer": "Yes, the television does use power when it is on standby. To minimize standby power consumption, switch the television off at the wall or use a power strip [TIP-TV-01].",
+            "tip_ids": [
+                "TIP-TV-01",
+                "TIP-FAN-01"
+            ],
+            "context": "- Refrigerator: 38 kWh per month (38% of the total)\n- Air conditioner: 31 kWh per month (31% of the total)\n- Water heater: 5 kWh per month (5% of the total)"
+        }
+    ]
+}

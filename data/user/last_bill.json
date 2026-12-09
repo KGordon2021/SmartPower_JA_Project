@@ -1,0 +1,39 @@
+{
+    "inputs": {
+        "kwh": 232.68,
+        "fuel_rate": 23.56,
+        "ipp_rate": 11.27,
+        "fx_percent": 3.225,
+        "balance_brought_forward": 12.4,
+        "deposit_interest": 0.0,
+        "days_in_month": 31,
+        "late": false,
+        "on_time": false
+    },
+    "previous_inputs": {
+        "kwh": 100.0,
+        "fuel_rate": 33.008,
+        "ipp_rate": 13.84,
+        "fx_percent": 1.63,
+        "balance_brought_forward": 0.0,
+        "deposit_interest": 0.0,
+        "days_in_month": 30,
+        "late": false,
+        "on_time": false
+    },
+    "bill": {
+        "period_start": "2026-09-26",
+        "period_end": "2026-10-27",
+        "days_in_month": 31,
+        "found": [
+            "kwh",
+            "fuel_rate",
+            "ipp_rate",
+            "fx_percent",
+            "balance_brought_forward",
+            "days_in_month",
+            "period"
+        ],
+        "missing": []
+    }
+}

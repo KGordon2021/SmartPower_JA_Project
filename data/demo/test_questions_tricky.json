@@ -1,0 +1,80 @@
+[
+    {
+        "question": "What time does the bank open each day?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "How do I wash my car?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "Which mobile app is best for learning Spanish?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "How many hours should my child sleep each night?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "Is it safe to leave food out in the sun?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "What should I cook for dinner on Sunday?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "How do I open a window that is stuck?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "Who should I call for annual maintenance on my car?",
+        "expected_tip_id": null,
+        "should_decline": true,
+        "note": "Off topic, but shares a word with a tip"
+    },
+    {
+        "question": "My light bill is too high, what can I do?",
+        "expected_tip_id": null,
+        "should_decline": false,
+        "note": "On topic, but worded differently from the tips"
+    },
+    {
+        "question": "How do I reduce my JPS bill?",
+        "expected_tip_id": null,
+        "should_decline": false,
+        "note": "On topic, but worded differently from the tips"
+    },
+    {
+        "question": "Is it cheaper to use a fan than the AC?",
+        "expected_tip_id": null,
+        "should_decline": false,
+        "note": "On topic, but worded differently from the tips"
+    },
+    {
+        "question": "Does leaving my phone charger plugged in waste current?",
+        "expected_tip_id": null,
+        "should_decline": false,
+        "note": "On topic, but worded differently from the tips"
+    },
+    {
+        "question": "What temperature should my fridge be?",
+        "expected_tip_id": null,
+        "should_decline": false,
+        "note": "On topic, but worded differently from the tips"
+    }
+]

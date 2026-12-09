@@ -1,0 +1,376 @@
+[
+    {
+        "id": "H1",
+        "name": "Small apartment",
+        "appliances": [
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 6
+            },
+            {
+                "name": "Television",
+                "watts": 100,
+                "hours_per_day": 5,
+                "quantity": 1
+            },
+            {
+                "name": "Ceiling fan",
+                "watts": 60,
+                "hours_per_day": 10,
+                "quantity": 2
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-FRIDGE-01",
+            "TIP-FAN-01",
+            "TIP-TV-01"
+        ]
+    },
+    {
+        "id": "H2",
+        "name": "Family with heavy air conditioning",
+        "appliances": [
+            {
+                "name": "Air conditioner",
+                "watts": 1500,
+                "hours_per_day": 8,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 8
+            },
+            {
+                "name": "Television",
+                "watts": 100,
+                "hours_per_day": 4,
+                "quantity": 1
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-AC-01",
+            "TIP-AC-02",
+            "TIP-FRIDGE-01"
+        ]
+    },
+    {
+        "id": "H3",
+        "name": "Electric water heater home",
+        "appliances": [
+            {
+                "name": "Water heater",
+                "watts": 3000,
+                "hours_per_day": 2,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "Air conditioner",
+                "watts": 1200,
+                "hours_per_day": 4,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 10
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-WH-01",
+            "TIP-WH-02",
+            "TIP-AC-01"
+        ]
+    },
+    {
+        "id": "H4",
+        "name": "Large family with a dryer",
+        "appliances": [
+            {
+                "name": "Clothes dryer",
+                "watts": 3000,
+                "hours_per_day": 1.5,
+                "quantity": 1
+            },
+            {
+                "name": "Air conditioner",
+                "watts": 1500,
+                "hours_per_day": 6,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 2
+            },
+            {
+                "name": "Washing machine",
+                "watts": 500,
+                "hours_per_day": 1,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 12
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-AC-01",
+            "TIP-FRIDGE-02",
+            "TIP-DRY-01"
+        ]
+    },
+    {
+        "id": "H5",
+        "name": "Home with a pool pump",
+        "appliances": [
+            {
+                "name": "Pool pump",
+                "watts": 1100,
+                "hours_per_day": 6,
+                "quantity": 1
+            },
+            {
+                "name": "Air conditioner",
+                "watts": 1500,
+                "hours_per_day": 4,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 10
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-PUMP-01",
+            "TIP-AC-01",
+            "TIP-FRIDGE-01"
+        ]
+    },
+    {
+        "id": "H6",
+        "name": "Shop house with heavy lighting",
+        "appliances": [
+            {
+                "name": "Fluorescent lights",
+                "watts": 20,
+                "hours_per_day": 10,
+                "quantity": 20
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "Ceiling fan",
+                "watts": 60,
+                "hours_per_day": 10,
+                "quantity": 3
+            },
+            {
+                "name": "Television",
+                "watts": 100,
+                "hours_per_day": 6,
+                "quantity": 1
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-LIGHT-01",
+            "TIP-FRIDGE-01",
+            "TIP-FAN-01"
+        ]
+    },
+    {
+        "id": "H7",
+        "name": "Studio, minimal appliances",
+        "appliances": [
+            {
+                "name": "Refrigerator",
+                "watts": 100,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 5,
+                "quantity": 4
+            },
+            {
+                "name": "Television",
+                "watts": 80,
+                "hours_per_day": 4,
+                "quantity": 1
+            },
+            {
+                "name": "Standing fan",
+                "watts": 55,
+                "hours_per_day": 8,
+                "quantity": 1
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-FRIDGE-01",
+            "TIP-FAN-01",
+            "TIP-TV-01"
+        ]
+    },
+    {
+        "id": "H8",
+        "name": "Washing and ironing household",
+        "appliances": [
+            {
+                "name": "Washing machine",
+                "watts": 500,
+                "hours_per_day": 2,
+                "quantity": 1
+            },
+            {
+                "name": "Clothes iron",
+                "watts": 1000,
+                "hours_per_day": 1,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "Air conditioner",
+                "watts": 1200,
+                "hours_per_day": 3.5,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 8
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-AC-01",
+            "TIP-FRIDGE-01",
+            "TIP-WASH-01"
+        ]
+    },
+    {
+        "id": "H9",
+        "name": "Water heater and dryer",
+        "appliances": [
+            {
+                "name": "Water heater",
+                "watts": 3000,
+                "hours_per_day": 1.5,
+                "quantity": 1
+            },
+            {
+                "name": "Clothes dryer",
+                "watts": 3000,
+                "hours_per_day": 1,
+                "quantity": 1
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 6
+            },
+            {
+                "name": "Television",
+                "watts": 100,
+                "hours_per_day": 3,
+                "quantity": 1
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-WH-01",
+            "TIP-DRY-01",
+            "TIP-FRIDGE-01"
+        ]
+    },
+    {
+        "id": "H10",
+        "name": "Air conditioning plus fans",
+        "appliances": [
+            {
+                "name": "Air conditioner",
+                "watts": 1500,
+                "hours_per_day": 5,
+                "quantity": 1
+            },
+            {
+                "name": "Ceiling fan",
+                "watts": 60,
+                "hours_per_day": 12,
+                "quantity": 3
+            },
+            {
+                "name": "Refrigerator",
+                "watts": 150,
+                "hours_per_day": 24,
+                "quantity": 1
+            },
+            {
+                "name": "LED bulbs",
+                "watts": 10,
+                "hours_per_day": 6,
+                "quantity": 8
+            },
+            {
+                "name": "Washing machine",
+                "watts": 500,
+                "hours_per_day": 0.5,
+                "quantity": 1
+            }
+        ],
+        "expected_tip_ids": [
+            "TIP-AC-01",
+            "TIP-FAN-01",
+            "TIP-FRIDGE-01"
+        ]
+    }
+]

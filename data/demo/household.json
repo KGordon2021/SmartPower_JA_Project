@@ -1,0 +1,90 @@
+{
+    "name": "Household A (fictional)",
+    "notes": "The demo household. Fictional: no real customer data.",
+    "appliances": [
+        {
+            "name": "Air conditioner",
+            "watts": 1200.0,
+            "hours_per_day": 8.0,
+            "quantity": 1
+        },
+        {
+            "name": "Refrigerator",
+            "watts": 500,
+            "hours_per_day": 24,
+            "quantity": 1
+        },
+        {
+            "name": "Water heater",
+            "watts": 1000,
+            "hours_per_day": 1.5,
+            "quantity": 1
+        },
+        {
+            "name": "LED bulbs",
+            "watts": 10,
+            "hours_per_day": 6,
+            "quantity": 8
+        },
+        {
+            "name": "Television",
+            "watts": 100,
+            "hours_per_day": 5,
+            "quantity": 3
+        },
+        {
+            "name": "Ceiling fan",
+            "watts": 60,
+            "hours_per_day": 10,
+            "quantity": 2
+        },
+        {
+            "name": "Washing machine",
+            "watts": 800,
+            "hours_per_day": 1,
+            "quantity": 1
+        },
+        {
+            "name": "Microwave oven",
+            "watts": 1000,
+            "hours_per_day": 0.5,
+            "quantity": 1
+        },
+        {
+            "name": "Electric kettle",
+            "watts": 800,
+            "hours_per_day": 0.2,
+            "quantity": 1
+        },
+        {
+            "name": "Wall fan",
+            "watts": 60,
+            "hours_per_day": 8,
+            "quantity": 2
+        },
+        {
+            "name": "Standing fan",
+            "watts": 60,
+            "hours_per_day": 8,
+            "quantity": 2
+        },
+        {
+            "name": "Laptop",
+            "watts": 50,
+            "hours_per_day": 4,
+            "quantity": 2
+        },
+        {
+            "name": "Desktop computer",
+            "watts": 200,
+            "hours_per_day": 6,
+            "quantity": 1
+        },
+        {
+            "name": "Printer",
+            "watts": 100,
+            "hours_per_day": 0.5,
+            "quantity": 1
+        }
+    ]
+}
